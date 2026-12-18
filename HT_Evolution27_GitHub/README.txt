@@ -1,0 +1,1 @@
+Upload index.html and ht-logo.png together into the same GitHub Pages folder. The relative image URL ./ht-logo.png resolves to the hosted image in that folder. Enable GitHub Pages if needed. Open the published folder URL or embed it in Google Sites. Countdown target: April 20, 2027, midnight New York time.
